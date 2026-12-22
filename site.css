@@ -27,6 +27,11 @@ li{margin:.3em 0}
 .card p{margin:0;color:var(--muted);font-size:.95rem}
 .note{color:var(--muted);font-size:.93rem}
 @media (max-width:520px){h1{font-size:1.6rem}.hero img{width:76px;height:76px;border-radius:18px}.shots img{height:360px}}
+select{font:inherit;font-size:.95rem;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.v{display:inline-block;background:var(--lime);color:#0e1512;font-size:.72rem;font-weight:800;border-radius:999px;padding:1px 9px;margin-inline-start:8px;vertical-align:middle}
+.toc{columns:2;column-gap:28px;list-style:none;padding:0}@media (max-width:520px){.toc{columns:1}}
+.toc a{text-decoration:none;font-weight:600}
+.ch{scroll-margin-top:16px}
 footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
 section[lang]{display:none}
 section[lang].on{display:block}
