@@ -1,0 +1,202 @@
+{
+ "build": 1,
+ "film": {
+  "ru": 374.2,
+  "en": 386.4
+ },
+ "lead": {
+  "ru": 12.5,
+  "en": 12.5
+ },
+ "chapters": [
+  {
+   "id": "install",
+   "section": "start",
+   "title": {
+    "ru": "Установка",
+    "en": "Setup",
+    "he": "התקנה",
+    "ar": "التثبيت",
+    "uk": "Встановлення",
+    "de": "Installation",
+    "es": "Instalación",
+    "es-MX": "Instalación",
+    "fr": "Installation",
+    "pt-BR": "Instalação",
+    "tr": "Kurulum"
+   },
+   "seconds": {
+    "ru": 40.1,
+    "en": 39.9
+   }
+  },
+  {
+   "id": "treadmill",
+   "section": "treadmill",
+   "title": {
+    "ru": "Подключи дорожку",
+    "en": "Connect the treadmill",
+    "he": "חבר את ההליכון",
+    "ar": "وصّل جهاز الجري",
+    "uk": "Підключи доріжку",
+    "de": "Laufband verbinden",
+    "es": "Conecta la cinta",
+    "es-MX": "Conecta la caminadora",
+    "fr": "Connecte le tapis",
+    "pt-BR": "Conecte a esteira",
+    "tr": "Koşu bandını bağla"
+   },
+   "seconds": {
+    "ru": 29.6,
+    "en": 31.2
+   }
+  },
+  {
+   "id": "first",
+   "section": "before",
+   "title": {
+    "ru": "Первая тренировка",
+    "en": "First workout",
+    "he": "האימון הראשון",
+    "ar": "التمرين الأول",
+    "uk": "Перше тренування",
+    "de": "Das erste Training",
+    "es": "Primer entreno",
+    "es-MX": "Primer entrenamiento",
+    "fr": "Première séance",
+    "pt-BR": "Primeiro treino",
+    "tr": "İlk antrenman"
+   },
+   "seconds": {
+    "ru": 35.5,
+    "en": 36.9
+   }
+  },
+  {
+   "id": "run",
+   "section": "workout",
+   "title": {
+    "ru": "Бег и ходьба",
+    "en": "Running and walking",
+    "he": "ריצה והליכה",
+    "ar": "الجري والمشي",
+    "uk": "Біг і ходьба",
+    "de": "Laufen und Gehen",
+    "es": "Correr y caminar",
+    "es-MX": "Correr y caminar",
+    "fr": "Course et marche",
+    "pt-BR": "Corrida e caminhada",
+    "tr": "Koşu ve yürüyüş"
+   },
+   "seconds": {
+    "ru": 74.1,
+    "en": 76.3
+   }
+  },
+  {
+   "id": "watch",
+   "section": "watch",
+   "title": {
+    "ru": "На запястье",
+    "en": "On your wrist",
+    "he": "על היד",
+    "ar": "على معصمك",
+    "uk": "На зап’ясті",
+    "de": "Am Handgelenk",
+    "es": "En la muñeca",
+    "es-MX": "En la muñeca",
+    "fr": "Au poignet",
+    "pt-BR": "No pulso",
+    "tr": "Bileğinde"
+   },
+   "seconds": {
+    "ru": 27.4,
+    "en": 27.5
+   }
+  },
+  {
+   "id": "finish",
+   "section": "after",
+   "title": {
+    "ru": "После финиша",
+    "en": "After the finish",
+    "he": "אחרי הסיום",
+    "ar": "بعد النهاية",
+    "uk": "Після фінішу",
+    "de": "Nach dem Ziel",
+    "es": "Después de la meta",
+    "es-MX": "Después de la meta",
+    "fr": "Après l’arrivée",
+    "pt-BR": "Depois da chegada",
+    "tr": "Bitişten sonra"
+   },
+   "seconds": {
+    "ru": 29.1,
+    "en": 30.6
+   }
+  },
+  {
+   "id": "pain",
+   "section": "after",
+   "title": {
+    "ru": "Если заболело",
+    "en": "If something hurts",
+    "he": "אם משהו כואב",
+    "ar": "إذا شعرت بألم",
+    "uk": "Якщо заболіло",
+    "de": "Wenn etwas wehtut",
+    "es": "Si algo te duele",
+    "es-MX": "Si algo te duele",
+    "fr": "Si tu as mal",
+    "pt-BR": "Se algo doer",
+    "tr": "Bir yerin ağrırsa"
+   },
+   "seconds": {
+    "ru": 45.9,
+    "en": 47.9
+   }
+  },
+  {
+   "id": "weeks",
+   "section": "progress",
+   "title": {
+    "ru": "Неделя за неделей",
+    "en": "Week by week",
+    "he": "שבוע אחרי שבוע",
+    "ar": "أسبوعًا بعد أسبوع",
+    "uk": "Тиждень за тижнем",
+    "de": "Woche für Woche",
+    "es": "Semana a semana",
+    "es-MX": "Semana a semana",
+    "fr": "Semaine après semaine",
+    "pt-BR": "Semana a semana",
+    "tr": "Haftadan haftaya"
+   },
+   "seconds": {
+    "ru": 37.9,
+    "en": 38.9
+   }
+  },
+  {
+   "id": "forty",
+   "section": "modes",
+   "title": {
+    "ru": "Сорок минут",
+    "en": "Forty minutes",
+    "he": "ארבעים דקות",
+    "ar": "أربعون دقيقة",
+    "uk": "Сорок хвилин",
+    "de": "Vierzig Minuten",
+    "es": "Cuarenta minutos",
+    "es-MX": "Cuarenta minutos",
+    "fr": "Quarante minutes",
+    "pt-BR": "Quarenta minutos",
+    "tr": "Kırk dakika"
+   },
+   "seconds": {
+    "ru": 42.9,
+    "en": 45.6
+   }
+  }
+ ]
+}
