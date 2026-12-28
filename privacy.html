@@ -36,18 +36,18 @@
 <nav><a href="./guide.html">Guide</a><a href="./videos.html">Videos</a><a href="./news.html">What’s new</a><a href="./support.html">Support</a></nav>
 <button class="ghost" type="button" popovertarget="langs" aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.500 5 12.500 0 18M12 3c-5 5.500-5 12.500 0 18"/></svg><span class="word">English</span></button>
 <button class="ghost burger" type="button" popovertarget="menu" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-<a class="go" href="https://apps.apple.com/app/id6836353382">Get the app</a>
+<a class="go" href="https://apps.apple.com/app/id6836353382" data-apk="https://github.com/IgorGorelik/runback-app/releases/latest/download/RunBack.apk">Get the app</a>
 </div><div class="seg" id="page" aria-hidden="true"><i class="warm" style="flex-grow:5"></i><i class="run" style="flex-grow:7"></i><i class="walk" style="flex-grow:2"></i><i class="run" style="flex-grow:7"></i><i class="walk" style="flex-grow:2"></i><i class="run" style="flex-grow:7"></i><i class="cool" style="flex-grow:5"></i></div></header>
 <div id="langs" popover><a href="./privacy.html" lang="en" hreflang="en" dir="ltr" data-say="Read in English" aria-current=true>English</a><a href="./ru/privacy.html" lang="ru" hreflang="ru" dir="ltr" data-say="Читать на русском">Русский</a><a href="./he/privacy.html" lang="he" hreflang="he" dir="rtl" data-say="לקריאה בעברית">עברית</a><a href="./ar/privacy.html" lang="ar" hreflang="ar" dir="rtl" data-say="القراءة بالعربية">العربية</a><a href="./uk/privacy.html" lang="uk" hreflang="uk" dir="ltr" data-say="Читати українською">Українська</a><a href="./de/privacy.html" lang="de" hreflang="de" dir="ltr" data-say="Auf Deutsch lesen">Deutsch</a><a href="./es/privacy.html" lang="es" hreflang="es" dir="ltr" data-say="Leer en español">Español</a><a href="./fr/privacy.html" lang="fr" hreflang="fr" dir="ltr" data-say="Lire en français">Français</a><a href="./pt-BR/privacy.html" lang="pt-BR" hreflang="pt-BR" dir="ltr" data-say="Ler em português">Português (Brasil)</a><a href="./tr/privacy.html" lang="tr" hreflang="tr" dir="ltr" data-say="Türkçe okuyun">Türkçe</a></div>
 <nav id="menu" popover><a href="./guide.html">Guide</a><a href="./videos.html">Videos</a><a href="./news.html">What’s new</a><a href="./support.html">Support</a><a href="./privacy.html">Privacy</a></nav>
 <main id="main">
 <div class="wrap policy"><h1>Privacy Policy</h1>
-<p class="note">Run: Back in Shape · Updated 23 December 2026</p>
+<p class="note">Run: Back in Shape · Updated 28 December 2026</p>
 <p>Run: Back in Shape is a personal treadmill return-to-running coach for iPhone and Apple Watch, made by an independent developer, Igor Gorelik. The app has no accounts and no servers, and the developer does not collect any of your data.</p>
 <h2>What the app uses</h2>
 <ul>
 <li><strong>Apple Health (HealthKit).</strong> With your permission, the app reads heart rate, resting heart rate, heart rate variability, sleep, date of birth (to estimate your maximum heart rate), body weight, active energy and distance, and saves your workouts and weigh-ins to Apple Health.</li>
-<li><strong>Your workout diary and settings</strong> are stored only on your iPhone and Apple Watch. The iPhone and the watch exchange workout data directly with each other.</li>
+<li><strong>Your workout diary and settings</strong> are stored only on your iPhone and Apple Watch. The iPhone and the watch exchange workout data directly with each other. The one exception is backup: if iCloud Backup is on, iOS may save the app’s data, including the diary, to your iCloud account. The developer has no access to that copy. You can leave the app out of the backup in your iCloud settings.</li>
 <li><strong>Apple Music.</strong> If you choose a playlist, album or artist, the app reads your music library to play it during workouts.</li>
 <li><strong>Bluetooth.</strong> If you connect a treadmill, the app reads its speed, incline and distance and, with your permission, controls it. Nothing leaves the iPhone.</li>
 <li><strong>Camera and photos.</strong> Only if you add a profile picture. It stays on this iPhone.</li>
@@ -59,11 +59,14 @@
 <ul>
 <li>It does not send your data to the developer or to any third party.</li>
 <li>It has no analytics, no advertising and no tracking.</li>
-<li>It does not store health data in iCloud.</li>
+<li>It does not sync your diary or health data through iCloud.</li>
 <li>Health data is never used for advertising or sold.</li>
 </ul>
 <h2>Your control</h2>
 <p>You can change or withdraw Health and Music permissions at any time in iOS Settings. You can export or delete your diary inside the app. Deleting the app removes all of its data from your device; data you saved to Apple Health stays there until you delete it in the Health app.</p>
+<h2 id="android">The Android app</h2>
+<p>The promises are the same: no analytics, no ads and no data sent to the developer. A few things work differently.</p>
+<ul><li><strong>Internet.</strong> The app has no permission to use the internet, so it can’t send anything on its own.</li><li><strong>Diary.</strong> Workouts, heart rate, effort, pain and notes are kept in the app’s own storage on your phone. The app does not use Health Connect.</li><li><strong>Google backup.</strong> Your diary doesn’t go there: cloud backup is turned off for this app. When you set up a new phone, Android may copy the diary straight from the old one.</li><li><strong>Bluetooth.</strong> The app reads heart rate from your sensor, and speed, incline and distance from your treadmill. It controls the treadmill only with your permission. On Android 10 and 11, the system won’t let an app search for these devices without location access. The app does not determine or record where you are.</li><li><strong>Notifications.</strong> They show the timer during a workout.</li><li><strong>Voice.</strong> Phrases that aren’t pre-recorded are spoken by the text-to-speech engine selected on your phone. How it handles the text depends on its developer.</li><li><strong>Download.</strong> The app file is hosted on GitHub. Like any website, GitHub sees the IP address of whoever downloads it.</li><li><strong>Deleting.</strong> In “Diary” you can delete a single entry or erase everything. Deleting the app also removes the diary from the phone.</li></ul>
 <h2>Not medical advice</h2>
 <p>The app gives general training guidance and is not a medical device. Consult a doctor before starting a training program, especially after injury or illness.</p>
 <h2>Children</h2>

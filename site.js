@@ -19,6 +19,12 @@
   }
   langs.forEach(a => a.addEventListener('click', () => { keep('site-lang', a.lang); if (location.hash) a.hash = location.hash; }));
 
+  // App Store или APK: на телефоне и Mac — своя кнопка, на прочих компьютерах обе
+  const mine = /android/i.test(navigator.userAgent) ? 'android' : /iPhone|iPad|Macintosh/.test(navigator.userAgent) ? 'apple' : '';
+  if (mine) $$('.get [data-for]').forEach(x => x.hidden = x.dataset.for !== mine);
+  if (mine) $$('.free[data-apple]').forEach(x => x.textContent = x.dataset[mine]);
+  if (mine === 'android') $$('[data-apk]').forEach(x => x.href = x.dataset.apk);
+
   // Полоса в шапке: сколько страницы пройдено, как в тренировке
   const parts = $$('#page i'), mins = parts.map(i => +i.style.flexGrow), long = mins.reduce((a, b) => a + b, 0);
   const jobs = [() => {

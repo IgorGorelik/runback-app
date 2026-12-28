@@ -148,6 +148,17 @@ i.warm,i.cool{background:var(--warm)}i.walk,i.brisk{background:var(--walk)}i.run
 .steps .warm{background:#a9bcff}.steps .walk{background:#7fd6cb}
 .steps h3{font-size:26px;margin-bottom:10px}
 
+/* серия и награды: двенадцать тренировок января */
+.wins .dev{margin-inline:auto}
+.weeks{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;margin-top:40px;max-width:520px}
+.weeks i{aspect-ratio:1/2.2;border-radius:99px;background:var(--run)}
+.weeks i:nth-child(-n+8){background:var(--walk)}.weeks i:nth-child(-n+4){background:var(--warm)}
+
+/* App Store и APK */
+.get{display:flex;flex-wrap:wrap;gap:14px 20px}.get [hidden]{display:none}.get .small{margin-top:10px}
+.help .droid{grid-column:1/-1;background:var(--field);color:var(--ink)}
+.droid ol{list-style:decimal;padding-inline-start:1.3em;margin-block:14px;display:grid;gap:8px}
+
 /* скоро */
 section.soon{background:var(--dark);color:#eef5ef}
 section.soon .cols{grid-template-columns:330px 1fr}
