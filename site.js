@@ -34,7 +34,7 @@
   // Праздники языка и страны посетителя (FestiveKit). В обычный день ничего нет, и кнопки тоже
   const hero = $('.hero');
   if (hero && window.Festive) {
-    const fest = Festive.start({ hero, caps: '.ledge', words: 'h1, .lead, .small', holiday: new URLSearchParams(location.search).get('holiday') || undefined });
+    const fest = Festive.start({ hero, caps: '.ledge', words: 'h1, .lead, .small', page: 'section > .wrap, .rail, footer > .wrap', holiday: new URLSearchParams(location.search).get('holiday') || undefined });
     if (fest.holiday) {
       const all = ['.top nav', '#menu'].map(s => {
         const b = document.createElement('button'); b.type = 'button'; b.className = 'fest'; b.setAttribute('role', 'switch'); b.textContent = fest.label; $(s).append(b); return b;

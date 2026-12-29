@@ -63,6 +63,8 @@ section{padding-block:clamp(72px,9vw,132px)}
 .fest[aria-checked=true]::after{background:#a4d10f;box-shadow:none}
 [popover] .fest{display:block;width:100%;padding:11px 18px}
 
+/* праздник идёт по всей странице (FestiveKit, page): у самих секций position и z-index не ставить, иначе их фон закроет снег */
+
 /* отрезки */
 .seg{display:flex;gap:3px}
 .seg i{border-radius:5px;flex:1 1 0}
