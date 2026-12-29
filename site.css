@@ -182,6 +182,20 @@ details p{padding-bottom:20px;color:var(--soft)}
 .end{position:relative;overflow:clip;padding-bottom:0}
 .end .wrap{display:grid;gap:24px;justify-items:center;text-align:center;position:relative;z-index:2}
 .end .road{position:relative;height:300px;inset:auto}
+
+/* «Другие приложения»: полка, как «Ещё от разработчика» в App Store */
+.apps{padding-block:clamp(56px,7vw,96px);overflow:clip}
+.apps h2{font-size:clamp(28px,3.2vw,42px)}
+.rail{--side:max(20px,(100% - 1200px)/2);display:flex;gap:16px;overflow-x:auto;padding:26px var(--side) 22px;scroll-snap-type:x proximity;scroll-padding-inline:var(--side);scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.rail li{flex:none;overflow-wrap:break-word;width:212px;display:flex;flex-direction:column;gap:16px;padding:22px 20px 20px;border-radius:24px;border:1px solid var(--line);background:var(--bg);scroll-snap-align:start}
+@media(prefers-color-scheme:dark){.rail li{background:var(--field)}}
+.app{flex:1;display:flex;flex-direction:column;color:var(--ink);text-decoration:none}
+.app img{width:96px;height:96px;border-radius:22.4%;box-shadow:0 0 0 1px var(--line);margin-bottom:14px}
+.app b{line-height:1.25}.app span{margin-top:6px;text-wrap:pretty;color:var(--soft);font-size:16px;line-height:1.4}.app:hover b{text-decoration:underline}
+.open{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:8px 22px;border-radius:99px;background:#c6f432;color:#0e1512;font-weight:700;text-decoration:none}
+@media(hover:hover){.open:hover{background:#d5fb5c}}
+footer .more{justify-self:start;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:8px 22px;margin-block:8px;border-radius:99px;background:#c6f432;color:#0e1512;font-weight:700;text-decoration:none}
+.more svg{width:20px;flex:none}
 footer{background:var(--dark);color:#a9b9ad;font-size:15px;padding-block:40px}
 footer .wrap{display:grid;gap:12px}
 footer nav{display:flex;flex-wrap:wrap;gap:4px 24px}

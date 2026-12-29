@@ -25,6 +25,9 @@
   if (mine) $$('.free[data-apple]').forEach(x => x.textContent = x.dataset[mine]);
   if (mine === 'android') $$('[data-apk]').forEach(x => x.href = x.dataset.apk);
 
+  // «Другие приложения»: на Android «Открыть» ведёт на сайт, а не в App Store
+  if (mine === 'android') $$('.rail [data-site]').forEach(x => x.href = x.dataset.site);
+
   // Полоса в шапке: сколько страницы пройдено, как в тренировке
   const parts = $$('#page i'), mins = parts.map(i => +i.style.flexGrow), long = mins.reduce((a, b) => a + b, 0);
   const jobs = [() => {
