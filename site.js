@@ -25,8 +25,24 @@
   if (mine) $$('.free[data-apple]').forEach(x => x.textContent = x.dataset[mine]);
   if (mine === 'android') $$('[data-apk]').forEach(x => x.href = x.dataset.apk);
 
-  // «Другие приложения»: на Android «Открыть» ведёт на сайт, а не в App Store
-  if (mine === 'android') $$('.rail [data-site]').forEach(x => x.href = x.dataset.site);
+  // «Другие приложения» есть на каждой странице: меню закрывается, открытая глава остаётся
+  $$('a[href="#apps"]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); $('#menu').hidePopover?.();
+    $('#apps').scrollIntoView({ behavior: move ? 'smooth' : 'instant' }); $('.rail').focus({ preventScroll: true });
+  }));
+
+  // Праздники языка и страны посетителя (FestiveKit). В обычный день ничего нет, и кнопки тоже
+  const hero = $('.hero');
+  if (hero && window.Festive) {
+    const fest = Festive.start({ hero, caps: '.ledge', words: 'h1, .lead, .small', holiday: new URLSearchParams(location.search).get('holiday') || undefined });
+    if (fest.holiday) {
+      const all = ['.top nav', '#menu'].map(s => {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'fest'; b.setAttribute('role', 'switch'); b.textContent = fest.label; $(s).append(b); return b;
+      });
+      const show = () => all.forEach(b => b.setAttribute('aria-checked', fest.on));
+      all.forEach(b => b.onclick = () => { fest.toggle(); show(); }); show();
+    }
+  }
 
   // Полоса в шапке: сколько страницы пройдено, как в тренировке
   const parts = $$('#page i'), mins = parts.map(i => +i.style.flexGrow), long = mins.reduce((a, b) => a + b, 0);
@@ -120,6 +136,7 @@
     };
     const go = () => {
       const x = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))), c = x && x.closest('.chap');
+      if (x && !c) { if (!root.classList.contains('open')) open(null); return x.scrollIntoView({ behavior: 'instant' }); }
       clear(); open(c || null);
       c && c !== x ? x.scrollIntoView({ behavior: 'instant', block: 'center' }) : c ? scrollTo({ top: $('.gd').offsetTop - 70, behavior: 'instant' }) : scrollTo({ top: 0, behavior: 'instant' });
     };
